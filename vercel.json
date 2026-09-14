@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://beechwoods-cafe-demo.vercel.app/catering/:path*",
+      "permanent": true
+    }
+  ]
+}
