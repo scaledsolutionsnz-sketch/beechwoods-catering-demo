@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="en-NZ">
 <head>
-<script>if(location.hostname==='beechwoods-catering-demo.vercel.app'){location.replace('https://beechwoods-cafe-demo.vercel.app/catering'+location.pathname+location.search+location.hash);}</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Private feedback | Beechwoods Catering, Murchison</title>
-<meta name="description" content="Tell us how your visit to Beechwoods Catering went. Great visits go straight to Google, and anything we can do better comes directly to the team." />
+<title>Private feedback | Beechwoods Café, Murchison</title>
+<meta name="description" content="Tell us how your visit to Beechwoods Café went. Great visits go straight to Google, and anything we can do better comes directly to the team." />
 <meta name="theme-color" content="#2a211a" />
 <meta name="robots" content="noindex" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232a211a'/%3E%3Ctext x='50' y='70' font-size='60' font-family='Georgia,serif' fill='%23c8623b' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
@@ -60,7 +59,7 @@
   .nav-sheet a{color:oklch(0.99 0.01 74);font-family:var(--serif);font-size:1.4rem}
 
   .mhero{position:relative;background:var(--night);color:var(--bg);padding:150px 0 clamp(46px,7vw,74px);overflow:hidden}
-  .mhero::before{content:"";position:absolute;inset:0;background:url('img/function-room.webp') center/cover;opacity:.14}
+  .mhero::before{content:"";position:absolute;inset:0;background:url('img/interior.webp') center/cover;opacity:.14}
   .mhero .edge{position:relative}
   .mhero h1{color:oklch(0.99 0.01 74);font-size:clamp(2.6rem,6vw,4.4rem);margin:.7rem 0 .9rem}
   .mhero p{color:oklch(0.99 0.01 74 / .84);max-width:56ch;font-size:1.08rem}
@@ -116,27 +115,31 @@
 <body>
 
 <nav class="nav" id="nav">
-  <a href="index.html" class="wordmark"><img class="brand-logo" src="img/catering-logo.png" alt="Beechwoods Catering, Murchison NZ"></a>
+  <a href="index.html" class="wordmark"><img class="brand-logo" src="img/cafe-logo.webp" alt="Beechwoods Café, Murchison NZ"></a>
   <div class="nav-mid">
-    <a href="index.html#offer">Catering</a>
-    <a href="index.html#events">Events</a>
-    <a href="index.html#contact">Contact</a>
+    <a href="index.html#welcome">The Café</a>
+    <a href="menu.html">Menu</a>
+    <a href="index.html#gallery">Gallery</a>
+    <a href="index.html#voices" class="on">Reviews</a>
+    <a href="index.html#visit">Find Us</a>
   </div>
   <div class="nav-end">
-    <div class="switch"><a href="https://beechwoods-cafe-demo.vercel.app/">Café</a><a class="on">Catering</a></div>
+    <div class="switch"><a class="on" href="/" aria-current="page">Café</a><a href="/catering/">Catering</a></div>
     <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 <div class="nav-sheet" id="sheet">
-  <a href="index.html#offer">Catering</a>
-  <a href="index.html#events">Events</a>
-  <a href="index.html#contact">Contact</a>
-  <a href="https://beechwoods-cafe-demo.vercel.app/">The Café</a>
+  <a href="index.html#welcome">The Café</a>
+  <a href="menu.html">Menu</a>
+  <a href="index.html#gallery">Gallery</a>
+  <a href="index.html#voices">Reviews</a>
+  <a href="/catering/">Catering</a>
+  <a href="index.html#visit">Find Us</a>
 </div>
 
 <header class="mhero">
   <div class="edge">
-    <span class="eyebrow" style="color:oklch(0.86 0.06 70)">Beechwoods Catering · Murchison</span>
+    <span class="eyebrow" style="color:oklch(0.86 0.06 70)">Beechwoods Café · Murchison</span>
     <h1>Sorry we missed the mark.</h1>
   </div>
 </header>
@@ -145,21 +148,12 @@
   <div class="edge">
     <div class="rate-card">
       <div id="formStep">
-        <h2>Give us your feedback</h2>
-        <form action="https://formsubmit.co/info@beechwoodscafe.co.nz" method="post" id="fbForm">
-          <input type="hidden" name="_subject" value="Private feedback - Beechwoods Catering website" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="rating" id="ratingField" value="" />
-          <input type="hidden" name="_next" value="https://beechwoods-catering-demo.vercel.app/private.html?sent=1" />
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
-          <div class="field"><label for="fbName">Your name</label><input id="fbName" type="text" name="name" required /></div>
-          <div class="field"><label for="fbEmail">Email</label><input id="fbEmail" type="email" name="email" required /></div>
-          <div class="field"><label for="fbMsg">Your feedback</label><textarea id="fbMsg" name="message" required></textarea></div>
-          <button type="submit" class="btn btn-solid">Send to the team
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </button>
-        </form>
+        <h2>Tell the team directly</h2>
+        <p class="lead">We’re sorry your visit missed the mark. Send us a private note and it will open as an email draft addressed to the Beechwoods team.</p>
+        <a id="privateEmail" class="btn btn-solid" href="#" target="_blank" rel="noopener">
+          Email the team
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
       </div>
 
       <div class="sent" id="sentPanel">
@@ -175,7 +169,7 @@
   <div class="edge">
     <div class="top">
       <div>
-        <img class="brand-logo foot-logo" src="img/catering-logo.png" alt="Beechwoods Catering, Murchison NZ">
+        <img class="brand-logo foot-logo" src="img/cafe-logo.webp" alt="Beechwoods Café, Murchison NZ">
         <p>The good stop on State Highway 6. Coffee, food and a warm room, open 7 days.</p>
       </div>
       <nav>
@@ -183,24 +177,24 @@
           <h5>Visit</h5>
           <ul>
             <li>State Highway 6, Murchison</li>
-            <li>Summer hours: 8am&ndash;5pm daily</li>
+            <li>Summer hours: 8am&ndash;5pm Saturday&ndash;Thursday; 8am&ndash;4pm Friday</li>
             <li><a href="tel:+6435239571">03 523 9571</a></li>
           </ul>
         </div>
         <div>
           <h5>More</h5>
           <ul>
-            <li><a href="https://beechwoods-cafe-demo.vercel.app/menu.html">Menu</a></li>
-            <li><a href="index.html#offer">Food &amp; Coffee</a></li>
-            <li><a href="index.html#contact">Reviews</a></li>
-            <li><a href="index.html">Catering &amp; Events</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="index.html#food">Food &amp; Coffee</a></li>
+            <li><a href="index.html#voices">Reviews</a></li>
+            <li><a href="/catering/">Catering &amp; Events</a></li>
           </ul>
         </div>
       </nav>
     </div>
     <div class="base">
-      <span>© <span id="yr"></span> Beechwoods Catering, Murchison</span>
-      <span><a href="https://beechwoods-cafe-demo.vercel.app/terms.html">Terms</a> &nbsp;·&nbsp; <a href="https://beechwoods-cafe-demo.vercel.app/privacy.html">Privacy</a></span>
+      <span>© <span id="yr"></span> Beechwoods Café, Murchison</span>
+      <span><a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy</a></span>
     </div>
   </div>
 </footer>
@@ -217,7 +211,12 @@
 
   var params=new URLSearchParams(location.search);
   var r=Number(params.get('rating'));
-  if(r>=1&&r<=5){document.getElementById('ratingField').value=r}
+  var email=document.getElementById('privateEmail');
+  if(email){
+    var subject='Private feedback for Beechwoods Cafe';
+    if(r>=1&&r<=5) subject+=' (rating: '+r+'/5)';
+    email.href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent('info@beechwoodscafe.co.nz')+'&su='+encodeURIComponent(subject)+'&body='+encodeURIComponent('Hi Beechwoods team,\n\nI wanted to share some private feedback about my visit.\n\n');
+  }
   if(params.get('sent')==='1'){
     document.getElementById('formStep').style.display='none';
     document.getElementById('sentPanel').classList.add('show');
