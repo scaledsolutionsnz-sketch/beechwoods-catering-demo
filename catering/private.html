@@ -212,7 +212,7 @@
   if(email){
     var subject='Private feedback for Beechwoods Catering';
     if(r>=1&&r<=5) subject+=' (rating: '+r+'/5)';
-    email.href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent('info@beechwoodscafe.co.nz')+'&su='+encodeURIComponent(subject)+'&body='+encodeURIComponent('Hi Beechwoods team,\n\nI wanted to share some private feedback about my visit.\n\n');
+    email.href='mailto:info@beechwoodscafe.co.nz?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent('Hi Beechwoods team,\r\n\r\nI wanted to share some private feedback about my visit.\r\n\r\n');
   }
   if(params.get('sent')==='1'){
     document.getElementById('formStep').style.display='none';
