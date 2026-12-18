@@ -5,7 +5,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Leave a review | Beechwoods Catering, Murchison</title>
-<meta name="description" content="Tell us how your visit to Beechwoods Catering went. Great visits go straight to Google, and anything we can do better comes directly to the team." />
+<meta name="description" content="Tell us how your visit to Beechwoods Catering went. Leave us a quick review on Google." />
 <meta name="theme-color" content="#2a211a" />
 <meta name="robots" content="noindex" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232a211a'/%3E%3Ctext x='50' y='70' font-size='60' font-family='Georgia,serif' fill='%23c8623b' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
@@ -145,11 +145,11 @@
 <section class="rate-wrap">
   <div class="edge">
     <div class="rate-card">
-      <div id="rateStep">
-        <h2>Tap a star to rate us</h2>
-        <p class="lead">How did we do today? 4 or 5 stars takes you straight to Google. 3 or under comes privately to the team.</p>
-        <div class="stars" id="stars" role="radiogroup" aria-label="Rate your visit out of five stars"></div>
-        <p class="stars-hint" id="starsHint">1 = not good &middot; 5 = great</p>
+      <div>
+        <h2>Leave us a review</h2>
+        <p class="lead">Tell others how we did on Google. It only takes a minute.</p>
+        <a class="btn btn-solid" href="https://search.google.com/local/writereview?placeid=ChIJ__PPY5XROm0R-oO-FQp3P5c">Leave a review on Google</a>
+        <p class="stars-hint" style="margin-top:1.2rem">Got feedback for us? <a href="mailto:info@beechwoodscafe.co.nz" style="text-decoration:underline">Email us</a></p>
       </div>
     </div>
   </div>
@@ -199,28 +199,6 @@
   sheet.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){sheet.classList.remove('open')})});
   document.getElementById('yr').textContent=new Date().getFullYear();
 
-  var starsBox=document.getElementById('stars');
-  var GOOGLE_REVIEW='https://www.google.com/search?sca_esv=36d223fbc6083f0e&rlz=1C5CHFA_enNZ1045NZ1045&sxsrf=APpeQns-wFOf-VNiVwkad_Iqh34tmluL3A:1786325102257&q=beechwoods+cafe&si=APenkKn5T4YN59srr511wD6k6Pufj9DEzRUvB1XJSwUeeT5afsYuRJnL5vK45zRZOacq8XRT_2gcCk2jHLe9CfbXIQXpTZH1JXVXVIan_M_zAWUwiJUZ32ElChi24qRitlMp1ZAhoieZ&sa=X&ved=2ahUKEwiWlbHJ85SWAxWVSmwGHVqaJwYQrrQLegQIIhAA&biw=1920&bih=1037&dpr=1.5#lrd=0x6d3ad19563cff3ff:0x973f770a15be83fa,3,,,,';
-  var starPath='M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9z';
-  var btns=[],chosen=0;
-  function paint(n){btns.forEach(function(bt,i){bt.classList.toggle('lit',i<n)})}
-  function pick(n){
-    chosen=n;paint(n);
-    if(n>=4){location.href=GOOGLE_REVIEW}
-    else{location.href='private.html?rating='+n}
-  }
-  for(var i=1;i<=5;i++){
-    (function(n){
-      var bt=document.createElement('button');
-      bt.type='button';
-      bt.setAttribute('aria-label',n+' star'+(n>1?'s':''));
-      bt.innerHTML='<svg viewBox="0 0 24 24"><path d="'+starPath+'"/></svg>';
-      bt.addEventListener('mouseenter',function(){paint(n)});
-      bt.addEventListener('mouseleave',function(){paint(chosen)});
-      bt.addEventListener('click',function(){pick(n)});
-      starsBox.appendChild(bt);btns.push(bt);
-    })(i);
-  }
 })();
 </script>
 </body>
